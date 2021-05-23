@@ -29,7 +29,9 @@ Fig-2:https://cdn.shopify.com/s/files/1/0544/1005/1777/products/product-image-12
 Fig-3: https://media-cldnry.s-nbcnews.com/image/upload/newscms/2020_12/1549418/educational-toys-kids-coronavirus-code-botzee-today-main1-200317-1549418.jpg   
 
 
-Fig-4: https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDVBE-EDUCATIOPLAY94795181B0EFFE/1602177212798_0..jpg 
+Fig-4: https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDVBE-EDUCATIOPLAY94795181B0EFFE/1602177212798_0..jpg
+
+Information Of Components to be used: 
 
 |serial Number |Components |Electrical/Mechanical Components| Mechanism |
 |--------------|-----------|--------------------------------|-----------|
