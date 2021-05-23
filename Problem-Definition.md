@@ -3,7 +3,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 
 ## 1.1 Question and answer
 
-                                                      TABLE 1: Questions And Answers
+                                                 TABLE 1: Questions And Answers
 
 
 | Sr.No |             Questions                |           Answer         |Objective/Function/Constraint|
@@ -21,7 +21,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 ## 1.2 Identifying Client's Objectives
    _Step1: Prepare a list of objectives_
                                              
-                                                          TABLE 2: Identify Objectives
+                                                   TABLE 2: Identify Objectives
 
 |Sr.No|Objectives|
 |-----|----------|
@@ -33,6 +33,8 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 Design a semi-automated 'Voice Responding interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. 
 
 ## 1.3 Identifying Constraints
+  _Step2: Prepare a list of constraints_
+                                                   TABLE 3: Identifying Constraints
 
 |Sr.no| Constraints|
 |-----|------------|
@@ -43,6 +45,8 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 Design a semi-automated 'Voice Responding interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. The machine should be in the given dimensions of 30cm x 15cm and light in weight.
 
 ## 1.4 Identifying Functions
+  _Step3: Prepare a list of functions_
+                                                   TABLE 4: Identifying Functions
 
 | Sr.No | Functions|
 |-------|----------|
