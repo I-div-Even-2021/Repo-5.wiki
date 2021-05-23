@@ -1,1 +1,27 @@
+# Voice responding toy
 In 21st century kids need fun methods to study and concentrate. And now as a result of corona virus kids are in home all the time and parents are busy with work from home and many other. So now with the help of educational bot it helps the kids to concentrate and learn things in new way without disturbing the parents. This bot will improve the creativity ,IQ and imagination of the kids.
+
+## 1.1 Question and answer
+
+                                                               TABLE 1: Questions And Answers
+
+
+| Sr.No |             Questions                |           Answer         |Objective/Function/Constraint|
+|-------|--------------------------------------|--------------------------|-----------------------------|
+|   1.  | Should the machine be automatic or manual?|The machine should be semi automatic and controlled over voice.|Objective|
+|   2.  | Machine should be fixed or portable?| The machine should be portable.|Objective|
+|3.| What should be the size of machine?| The dimension should be 30cm x 15cm.|Constraint|
+|4.| Should be the machine user friendly?| Yes, the machine should be user friendly and child safe.|Objective|
+|5.| What should be the features of the machine?| The machine should be able to accept voice commands from the user and act accordingly.|Function|
+|6.| What is the budget?||Constraint|
+|7.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
+
+
+## 1.2 Identifying Client's Objectives
+   _Step1: Prepare a list of objectives_
+                                             
+                                                                TABLE 2: Identify Objectives
+
+|Sr.No|Objectives|
+|-----|----------|
+|1.|Machine should be semi-automatic| 
