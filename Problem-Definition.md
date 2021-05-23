@@ -3,7 +3,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 
 ## 1.1 Question and answer
 
-                                                 TABLE 1: Questions And Answers
+                                                 `TABLE 1: Questions And Answers`
 
 
 | Sr.No |             Questions                |           Answer         |Objective/Function/Constraint|
