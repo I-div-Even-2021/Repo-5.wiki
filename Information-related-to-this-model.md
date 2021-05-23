@@ -1,7 +1,2 @@
-Videos related to this project:
-|sl.no|video links|
-|-----|-----------|
-|1.|https://youtu.be/FZxDSFWjIIs|
-|2.|https://youtu.be/v_Vck78mUkQ|
-|3.|https://youtu.be/1n_KjpMfVT0|
-|4.|https://youtu.be/w0gSQmvshSo|
+
+In 21st century kids need fun methods to study and concentrate. And now as a result of corona virus kids are in home all the time and parents are busy with work from and many other. So now with the help of educational bot it helps the kids to concentrate and learn things in new way without disturbing the parents. This bot will improve the creativity ,IQ and imagination of the kids.
