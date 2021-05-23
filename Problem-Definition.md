@@ -51,6 +51,6 @@ Design a semi-automated 'Voice automated interactive toy'. The machine should be
 |3.| It should be customizable|
 
 ## PROBLEM DEFINITION 1.3
-Design a semi-automated 'Voice automated interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. The machine should be in the given dimensions of 30cm x 15cm and light in weight. It should be voice activated and controlled, should be able to recite various things and greet as per the command. It should be customizable according to the user 
+Design a semi-automated 'Voice automated interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. The machine should be in the given dimensions of 30cm x 15cm and light in weight. It should be voice activated and controlled, should be able to recite various things and greet as per the command. It should be customizable according to the user.
 
  
