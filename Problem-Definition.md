@@ -3,7 +3,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 
 ## 1.1 Question and answer
 
-                                                 `TABLE 1: Questions And Answers`
+                                                   TABLE 1: Questions And Answers
 
 
 | Sr.No |             Questions                |           Answer         |Objective/Function/Constraint|
@@ -34,7 +34,8 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 
 ## 1.3 Identifying Constraints
   _Step2: Prepare a list of constraints_
-                                                   TABLE 3: Identifying Constraints
+                                                  
+                                                     TABLE 3: Identifying Constraints
 
 |Sr.no| Constraints|
 |-----|------------|
@@ -46,6 +47,7 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 
 ## 1.4 Identifying Functions
   _Step3: Prepare a list of functions_
+                                               
                                                    TABLE 4: Identifying Functions
 
 | Sr.No | Functions|
