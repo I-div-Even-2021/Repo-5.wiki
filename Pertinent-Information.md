@@ -31,4 +31,13 @@ Fig-3: https://media-cldnry.s-nbcnews.com/image/upload/newscms/2020_12/1549418/e
 
 Fig-4: https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDVBE-EDUCATIOPLAY94795181B0EFFE/1602177212798_0..jpg 
 
+|serial Number |Components |Electrical/Mechanical Components| Mechanism |
+|--------------|-----------|--------------------------------|-----------|
+|1|Arduino Board |Electrical Component |Arduino boards are able to read inputs-light on a sensor, a finger on button or a twitter message -and turn into an output -activating motor, turning on an LED, publishing something online. You can tell your board to do by sending set of instructions to the microcontroller on board |
+|2|Jumper wires |Electrical component |A electrical wire, or group of them in a cable with connector or pin at each end which is normally interconnected the components of bread board or other prototype or test circuit, internally or with other |
+|3|Speaker |Electrical component |   |
+|4|Bluetooth module |Electrical component |     |
+|5|APR33A3 Module |Electrical component | 
+
+
 
