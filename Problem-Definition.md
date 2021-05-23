@@ -1,4 +1,4 @@
-# Voice responding toy
+# Voice Responding interactive toy
 In 21st century kids need fun methods to study and concentrate. And now as a result of corona virus kids are in home all the time and parents are busy with work from home and many other. So now with the help of educational bot it helps the kids to concentrate and learn things in new way without disturbing the parents. This bot will improve the creativity ,IQ and imagination of the kids.
 
 ## 1.1 Question and answer
