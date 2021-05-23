@@ -19,12 +19,15 @@ Videos related to this project:
 |4.|https://youtu.be/w0gSQmvshSo|
 
 links for the above images used:
+
 Fig-1: https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/83254c72609299.5bed06357b558.jpg
+
 
 Fig-2:https://cdn.shopify.com/s/files/1/0544/1005/1777/products/product-image-1243623635_400x.jpg?v=1615057687     
 
 
 Fig-3: https://media-cldnry.s-nbcnews.com/image/upload/newscms/2020_12/1549418/educational-toys-kids-coronavirus-code-botzee-today-main1-200317-1549418.jpg   
+
 
 Fig-4: https://assetscdn1.paytm.com/images/catalog/product/K/KI/KIDVBE-EDUCATIOPLAY94795181B0EFFE/1602177212798_0..jpg 
 
