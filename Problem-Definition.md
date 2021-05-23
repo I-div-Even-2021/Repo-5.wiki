@@ -3,7 +3,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 
 ## 1.1 Question and answer
 
-                                                               TABLE 1: Questions And Answers
+                                                      TABLE 1: Questions And Answers
 
 
 | Sr.No |             Questions                |           Answer         |Objective/Function/Constraint|
@@ -21,7 +21,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 ## 1.2 Identifying Client's Objectives
    _Step1: Prepare a list of objectives_
                                              
-                                                                TABLE 2: Identify Objectives
+                                                          TABLE 2: Identify Objectives
 
 |Sr.No|Objectives|
 |-----|----------|
