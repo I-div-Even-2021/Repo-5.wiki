@@ -15,6 +15,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |5.| What should be the features of the machine?| The machine should be able to accept voice commands from the user and act accordingly.|Function|
 |6.| What is the budget?||Constraint|
 |7.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
+|8.| What should be the machine be able to respond?| The machine should be able to greet, recites rhymes, tables or alphabets.| Function|
 
 
 ## 1.2 Identifying Client's Objectives
@@ -25,3 +26,31 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |Sr.No|Objectives|
 |-----|----------|
 |1.|Machine should be semi-automatic| 
+|2.|Machine should be portable|
+|5.| Machine should be user friendly and child safe|
+
+## PROBLEM DEFINITION 1.1
+Design a semi-automated 'Voice automated interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. 
+
+## 1.3 Identifying Constraints
+
+|Sr.no| Constraints|
+|-----|------------|
+|1.|Dimensions of 30cm x 15cm|
+|2.|The machine should be lightweight|
+
+## PROBLEM DEFINITION 1.2
+Design a semi-automated 'Voice automated interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. The machine should be in the given dimensions of 30cm x 15cm and light in weight.
+
+## 1.4 Identifying Functions
+
+| Sr.No | Functions|
+|-------|----------|
+|1.| The machine should be able to accept command from the user and act accordingly.|
+|2.| The machine should be able to greet and recite rhymes, tables and alphabets|
+|3.| It should be customizable|
+
+## PROBLEM DEFINITION 1.3
+Design a semi-automated 'Voice automated interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe and customizable. The machine should be in the given dimensions of 30cm x 15cm and light in weight. It should be voice activated and controlled, should be able to recite various things and greet as per the command. It should be customizable according to the user 
+
+ 
