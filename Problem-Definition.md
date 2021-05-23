@@ -35,7 +35,7 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 ## 1.3 Identifying Constraints
   _Step2: Prepare a list of constraints_
                                                   
-                                               TABLE 3: Identifying Constraints
+                                                  TABLE 3: Identifying Constraints
 
 |Sr.no| Constraints|
 |-----|------------|
