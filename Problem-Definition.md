@@ -17,7 +17,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |6.| What is the budget?||Constraint|
 |7.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
 |8.| What should be the machine be able to respond?| The machine should be able to greet, recites rhymes, tables or alphabets.| Function|
-|9.| What is the budget of the project?|Under 4000Rs.|
+|9.| What is the budget of the project?|Under 4000Rs.|Constraint|
 
 
 ## 1.2 Identifying Client's Objectives
