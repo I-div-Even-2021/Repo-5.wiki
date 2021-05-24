@@ -17,6 +17,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |6.| What is the budget?||Constraint|
 |7.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
 |8.| What should be the machine be able to respond?| The machine should be able to greet, recites rhymes, tables or alphabets.| Function|
+|9.| What is the budget of the project?|Under 4000Rs.|
 
 
 ## 1.2 Identifying Client's Objectives
@@ -42,9 +43,10 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 |-----|------------|
 |1.|Dimensions of 30cm x 15cm|
 |2.|The machine should be lightweight|
+|3.|Should be built under 4000Rs.|
 
 ## PROBLEM DEFINITION 1.2
-Design a semi-automated 'Voice Responding interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe. The machine should be in the given dimensions of 30cm x 15cm and light in weight.
+Design a semi-automated 'Voice Responding interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe. The machine should be in the given dimensions of 30cm x 15cm and light in weight and built within 4000Rs.
 
 ## 1.4 Identifying Functions
   _Step3: Prepare a list of functions_
@@ -59,6 +61,6 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 |4.|Should be able to be remotely operated using mobile phone|
 
 ## PROBLEM DEFINITION 1.3
-Design a semi-automated 'Voice Responding  interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe. The machine should be in the given dimensions of 30cm x 15cm and light in weight. It should be voice activated and controlled, should be able to recite various things and greet as per the command remotely using mobile phone. It should be customizable according to the user.
+Design a semi-automated 'Voice Responding  interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe. The machine should be in the given dimensions of 30cm x 15cm and light in weight and built within 4000Rs. It should be voice activated and controlled, should be able to recite various things and greet as per the command remotely using mobile phone. It should be customizable according to the user.
 
  
