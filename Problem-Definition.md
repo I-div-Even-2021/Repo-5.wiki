@@ -27,7 +27,7 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |Sr.No|Objectives|
 |-----|----------|
 |1.|Machine should be semi-automatic|. 
-|2.|Machine should be portable.|
+|2.|Machine should be light weight.|
 |3.| Machine should be child safe.|
 |4.| Machine should be user friendly (easy to use).|
 
@@ -42,8 +42,7 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 |Sr.no| Constraints|
 |-----|------------|
 |1.|Dimensions of 30cm x 15cm.|
-|2.|The machine should be lightweight.|
-|3.|Should be built under 4000Rs.|
+|2.|Should be built under 4000Rs.|
 
 ## PROBLEM DEFINITION 1.2
 Design a semi-automated 'Voice Responding interactive toy'. The machine should be portable for the owner to use it easily and it should be user friendly with a guide. And most importantly, the machine should be child safe. The machine should be in the given dimensions of 30cm x 15cm and light in weight and built within 4000Rs.
@@ -56,7 +55,7 @@ Design a semi-automated 'Voice Responding interactive toy'. The machine should b
 | Sr.No | Functions|
 |-------|----------|
 |1.| The machine should be able to accept command from the user and act accordingly.|
-|2.| The machine should be able to greet and recite rhymes, tables and alphabets.|
+|2.| The machine should be able to recite rhymes, tables, mantras , alphabets etc.|
 |3.| User should be able to change the settings of the machine as per their convenience.|
 |4.| Should be able to be remotely operated using mobile phone.|
 
