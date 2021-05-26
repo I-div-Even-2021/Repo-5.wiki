@@ -35,9 +35,9 @@ Information Of Components to be used:
 |--------------|-----------|--------------------------------|-----------|
 |1|Arduino Board |Electrical Component |Arduino boards are able to read inputs-light on a sensor, a finger on button or a twitter message -and turn into an output -activating motor, turning on an LED, publishing something online. You can tell your board to do by sending set of instructions to the microcontroller on board |
 |2|Jumper wires |Electrical component |A electrical wire, or group of them in a cable with connector or pin at each end which is normally interconnected the components of bread board or other prototype or test circuit, internally or with other |
-|3|Speaker |Electrical component |   |
-|4|Bluetooth Module |Electrical component |     |
-|5|APR33A3 Module |Electrical component | 
+|3|Speaker |Electrical component |Speaker work by converting electrical energy into mechanical energy. The mechanical energy compresses air and converts the motion into sound energy or sound pressure level. When an electric current is sent through a coil of wire, it induces a magnetic field.|
+|4|Bluetooth Module |Electrical component |The Bluetooth technology manages the communication channel of the wireless part. The Bluetooth modules can transmit and receives the data wirelessly using two devices. The Bluetooth module can receive and transmits the data from a host system with the help of the host controller interface(HCL).|
+|5|APR33A3 Module |Electrical component |APR33A3 is a 8 Channel Voice Record & Audio Playback Board integrated with APR33A series IC which is a powerful audio processor along with high-performance audio analog-to-digital converters (ADCs) and digital-to-analog converters (DACs).| 
 
 
 
