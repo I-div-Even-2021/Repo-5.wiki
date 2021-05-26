@@ -14,10 +14,9 @@ In 21st century kids need fun methods to study and concentrate. And now as a res
 |3.| What should be the size of machine?| The dimension should be 30cm x 15cm.|Constraint|
 |4.| Should be the machine user friendly?| Yes, the machine should be user friendly and child safe.|Objective|
 |5.| What should be the features of the machine?| The machine should be able to accept voice commands from the user and act accordingly.|Function|
-|6.| What is the budget?||Constraint|
-|7.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
-|8.| What should be the machine be able to respond?| The machine should be able to greet, recites rhymes, tables or alphabets.| Function|
-|9.| What is the budget of the project?|Under 4000Rs.|Constraint|
+|6.| What other functions should be expected?| The machine should be customizable according to the user.|Function| 
+|7.| What should be the machine be able to respond?| The machine should be able to greet, recites rhymes, tables or alphabets.| Function|
+|8.| What is the budget of the project?|Under 4000Rs.|Constraint|
 
 
 ## 1.2 Identifying Client's Objectives
