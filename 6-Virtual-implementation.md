@@ -8,6 +8,7 @@ LOWER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/WhatsApp%20Image%202021-07-07%20at%2010.04.53.jpeg)
 WHOLE MODEL-
 
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2007-07-2021%2012_56_27.png)
 
 
 
