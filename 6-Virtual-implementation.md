@@ -1,3 +1,13 @@
+THREE DIMENSIONAL PARTS MODEL-
+UPPER PART-
+MIDDLE PART-
+LOWER PART-
+WHOLE MODEL-
+
+
+
+
+
 |SI NO|PARTS NAME|MATERIAL WITH THEY ARE MADE UP OFF|QUANTITY|SPECIFICATION|
 |-----|-----------|----|-----|-----|
 |1.|Microcontroller|-|2|Arduino uno|
@@ -12,3 +22,7 @@
 |10.|Breadboard||2||
 |11.|Potentiometer|-|1||
 |12.|Cells||||
+SUB-UNIT CIRCUITS-
+
+
+
