@@ -20,11 +20,11 @@ WHOLE MODEL-
 |4.|Wheel|Rubber|3||
 |5.|Toy Material|plastic|1m*1m||
 |6.|Ultra-sonic sensor|-|1|5V, 15mA Max Range - 4m, Min Range - 2cm, Measuring Angle - 15 degree|
-|7.|Speaker|-|1||
+|7.|Speaker|-|1|Power: 0.5W; Frequency Range: ~600-10KHz|
 |8.|Lcd screen|-|1|5V DC LCD type|
 |9.|wires|-|0.5m|-|
 |10.|Breadboard||2||
-|11.|Potentiometer|-|1||
+|11.|Potentiometer|-|1|10 K ohm|
 |12.|Cells||||
 
 SUB-UNIT CIRCUITS-
