@@ -3,7 +3,7 @@ THREE DIMENSIONAL PARTS MODEL-
 UPPER PART-
 
 MIDDLE PART-
-
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2007-07-2021%2009_16_15%20(2).png)
 LOWER PART-
 
 WHOLE MODEL-
