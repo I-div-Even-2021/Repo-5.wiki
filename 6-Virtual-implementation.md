@@ -30,6 +30,7 @@ WHOLE MODEL-
 
 SUB-UNIT CIRCUITS-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Bodacious%20Snicket-Uusam.png)
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Brave%20Bigery.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/PowerPoint%20Slide%20Show%20-%20%5BFlowchart%20of%20%20Inreactive%20unit%5D%2007-07-2021%2011_45_18.png)
 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/PowerPoint%20Slide%20Show%20-%20%5BFlowchart%20of%20%20Inreactive%20unit%5D%2007-07-2021%2011_45_29.png)
