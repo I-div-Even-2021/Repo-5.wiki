@@ -27,7 +27,8 @@ WHOLE MODEL-
 |10.|Breadboard||1||
 |11.|Potentiometer|-|1|10 K ohm|
 |12.|Cells||||
-|13.|Castor wheel|-|1|
+|13.|Castor wheel|-|1||
+
 SUB-UNIT CIRCUITS-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Bodacious%20Snicket-Uusam.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Brave%20Bigery.png)
