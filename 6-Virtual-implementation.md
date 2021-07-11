@@ -47,4 +47,4 @@ Battery Sizing :
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Battery%20Sizing.png)
 
 Motor Sizing : 
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Screenshot%20(27).png)
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Screenshot%20(27).png) 
