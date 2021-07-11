@@ -15,19 +15,19 @@ WHOLE MODEL-
 
 |SI NO|PARTS NAME|MATERIAL WITH THEY ARE MADE UP OFF|QUANTITY|SPECIFICATION|
 |-----|-----------|----|-----|-----|
-|1.|Microcontroller|-|2|Arduino uno|
+|1.|Microcontroller|-|3|Arduino uno|
 |2.|Battery|-|1|9V|
 |3.|DC Motor|-|2|12V,15 rpm|
-|4.|Wheel|Rubber|3||
+|4.|Wheel|Rubber|2||
 |5.|Toy Material|polyolefins(polypropylene or polyethylene)|1m*1m||
 |6.|Ultra-sonic sensor|-|1|5V, 15mA Max Range - 4m, Min Range - 2cm, Measuring Angle - 15 degree|
-|7.|Speaker|-|1|Power: 0.5W; Frequency Range: ~600-10KHz|
-|8.|Lcd screen|-|1|5V DC LCD type|
+|7.|Speaker|-|2|Power: 0.5W; Frequency Range: ~600-10KHz|
+|8.|Lcd screen|-|2|5V DC LCD type|
 |9.|wires|-|0.5m|-|
-|10.|Breadboard||2||
+|10.|Breadboard||1||
 |11.|Potentiometer|-|1|10 K ohm|
 |12.|Cells||||
-
+|13.|Castor wheel|-|1||
 SUB-UNIT CIRCUITS-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Bodacious%20Snicket-Uusam.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Brave%20Bigery.png)
