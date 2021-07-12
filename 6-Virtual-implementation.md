@@ -9,8 +9,9 @@ MIDDLE LOWER PART-
 LOWER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/WhatsApp%20Image%202021-07-07%20at%2010.04.53.jpeg)
 HAND PART-
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2012-07-2021%2007_45_45%20(2).png)
+WHOLE MODEL-
 ![]()
-
 
 |SI NO|PARTS NAME|MATERIAL WITH THEY ARE MADE UP OFF|QUANTITY|SPECIFICATION|
 |-----|-----------|----|-----|-----|
@@ -33,11 +34,6 @@ SUB-UNIT CIRCUITS-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Brave%20Bigery.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Circuit%20design%20test%20game%202%20_%20Tinkercad%20-%20Google%20Chrome%2010-07-2021%2016_13_38%20(3).png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Circuit%20design%20test%20game%202%20_%20Tinkercad%20-%20Google%20Chrome%2010-07-2021%2016_22_15%20(2).png)
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/PowerPoint%20Slide%20Show%20-%20%5BFlowchart%20of%20%20Inreactive%20unit%5D%2007-07-2021%2011_45_18.png)
-
-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/PowerPoint%20Slide%20Show%20-%20%5BFlowchart%20of%20%20Inreactive%20unit%5D%2007-07-2021%2011_45_29.png)
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/PowerPoint%20Slide%20Show%20-%20%5BFlowchart%20of%20%20Inreactive%20unit%5D%2007-07-2021%2011_45_35.png)
 
 
 
