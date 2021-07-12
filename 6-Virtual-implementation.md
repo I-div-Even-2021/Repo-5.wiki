@@ -37,10 +37,14 @@ SUB-UNIT CIRCUITS-
 CIRCUIT'S FLOWCHART
 CLOCK UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Clock%20unit.png)
+GAME UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Game%20Unit.png)
+MUSIC UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Music%20circuit.png)
+LOCOMOTION UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/locomotion%20unit.png)
-![]()
+WHOLE FLOWCHART-
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/whole%20circuit%20flowchart.png)
 
 
 
