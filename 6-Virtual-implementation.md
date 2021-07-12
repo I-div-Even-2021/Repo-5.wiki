@@ -29,7 +29,7 @@ LOWER PART-
 |13.|Castor wheel|-|1||
 
 SUB-UNIT CIRCUITS-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Bodacious%20Snicket-Uusam.png)
+
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Brave%20Bigery.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Circuit%20design%20test%20game%202%20_%20Tinkercad%20-%20Google%20Chrome%2010-07-2021%2016_13_38%20(3).png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Circuit%20design%20test%20game%202%20_%20Tinkercad%20-%20Google%20Chrome%2010-07-2021%2016_22_15%20(2).png)
