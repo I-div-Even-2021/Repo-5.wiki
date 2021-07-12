@@ -2,13 +2,12 @@ THREE DIMENSIONAL PARTS MODEL-
 
 UPPER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/WhatsApp%20Image%202021-07-07%20at%2010.09.23.jpeg)
-MIDDLE PART-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2007-07-2021%2009_16_15%20(2).png)
+MIDDLE UPPER PART-
+![]()
+MIDDLE LOWER MODEL-
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2007-07-2021%2012_56_27.png)
 LOWER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/WhatsApp%20Image%202021-07-07%20at%2010.04.53.jpeg)
-WHOLE MODEL-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/h.jfif)
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2007-07-2021%2012_56_27.png)
 
 
 
