@@ -49,8 +49,6 @@ LOCOMOTION UNIT-
 WHOLE FLOWCHART-
 ![]()
 
-
-
 Battery Sizing : 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/battery%20final.jpeg)
 
