@@ -10,6 +10,8 @@ LOWER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/WhatsApp%20Image%202021-07-07%20at%2010.04.53.jpeg)
 HAND PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2012-07-2021%2007_45_45%20(2).png)
+Assembly-
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/final%20assembly.png)
 WHOLE MODEL-
 ![]()
 
