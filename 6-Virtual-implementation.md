@@ -39,7 +39,7 @@ CLOCK UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Clock%20unit.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Game%20Unit.png)
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Music%20circuit.png)
-![]()
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/locomotion%20unit.png)
 ![]()
 
 
