@@ -42,7 +42,7 @@ CLOCK UNIT-
 GAME UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Game%20Unit.png)
 MUSIC UNIT-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Music%20circuit.png)
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Music%20circuit%20(1).png)
 LOCOMOTION UNIT-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/locomotion%20unit.png)
 WHOLE FLOWCHART-
