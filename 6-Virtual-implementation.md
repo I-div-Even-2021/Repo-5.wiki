@@ -51,5 +51,11 @@ WHOLE FLOWCHART-
 
 Battery Sizing : 
 
-Motor Sizing : 
+Motor Sizing :
+
+
+
+
+
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/ms%20final.jpeg) 
  
