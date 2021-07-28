@@ -2,6 +2,8 @@ THREE DIMENSIONAL PARTS MODEL-
 
 UPPER PART-
 
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/upper%20part.F.png)
+
 MIDDLE UPPER PART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2012-07-2021%2007_46_28%20(2).png)
 MIDDLE LOWER PART-
