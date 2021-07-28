@@ -32,9 +32,7 @@ Assembly-
 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Assembly.F.png)
 
-BOT ANIMATION-
 
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/virtual%20implementation.mp4)
 
 |SI NO|PARTS NAME|MATERIAL WITH THEY ARE MADE UP OFF|QUANTITY|SPECIFICATION|
 |-----|-----------|----|-----|-----|
