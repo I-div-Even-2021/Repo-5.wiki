@@ -69,9 +69,11 @@ LOCOMOTION UNIT-
 WHOLE FLOWCHART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/whole%20circuit%20flowchart%20(2).png)
 
-Battery Sizing : 
 
 Motor Sizing :
+
+
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/motor%20sizing.Final.png)
 
 
 
