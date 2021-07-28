@@ -16,8 +16,10 @@ CIRCUIT BOX-
 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/bottom%20box.F.png)
 
-HAND PART-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/Autodesk%20Inventor%20Professional%202021%2012-07-2021%2007_45_45%20(2).png)
+BOT ARM-
+
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/robotic%20arm.F.png)
+
 Assembly-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/final%20assembly.png)
 
