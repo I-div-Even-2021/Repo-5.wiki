@@ -70,14 +70,17 @@ WHOLE FLOWCHART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/whole%20circuit%20flowchart%20(2).png)
 
 
-Motor Sizing :
+MOTOR SIZING :
 
 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/motor%20sizing.Final.png)
 
 
 
+BATTERY SIZING :
 
 
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/ms%20final.jpeg) 
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/battery%20sizing.Final.png)
+
+ 
  
