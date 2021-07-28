@@ -20,6 +20,10 @@ BOT ARM-
 
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/robotic%20arm.F.png)
 
+WHEEL AXEL-
+
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/axel.F.png)
+
 Assembly-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/final%20assembly.png)
 
