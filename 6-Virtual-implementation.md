@@ -70,6 +70,11 @@ WHOLE FLOWCHART-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/whole%20circuit%20flowchart%20(2).png)
 
 
+BOT MASS CALCULATION :
+
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/mass%20calculation.jpeg)
+
+
 MOTOR SIZING :
 
 
