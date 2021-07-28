@@ -29,8 +29,8 @@ WHEEL-
 ![](https://github.com/I-div-Even-2021/Repo-5/blob/main/wheel.F.png)
 
 Assembly-
-![](https://github.com/I-div-Even-2021/Repo-5/blob/main/final%20assembly.png)
 
+![](https://github.com/I-div-Even-2021/Repo-5/blob/main/axel.F.png)
 
 |SI NO|PARTS NAME|MATERIAL WITH THEY ARE MADE UP OFF|QUANTITY|SPECIFICATION|
 |-----|-----------|----|-----|-----|
